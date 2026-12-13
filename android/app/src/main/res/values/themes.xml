@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#FF06140D</item>
+        <item name="colorPrimary">#FF145234</item>
+        <item name="colorPrimaryDark">#FF06140D</item>
+        <item name="colorAccent">#FFEAC45C</item>
+        <item name="colorControlActivated">#FFEAC45C</item>
+        <item name="android:textColorPrimary">#FFF4EBD0</item>
+        <item name="android:textColorSecondary">#FFA9BCA5</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="alertDialogTheme">@style/HeroDialog</item>
+    </style>
+    <style name="HeroDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+        <item name="colorAccent">#FFEAC45C</item>
+        <item name="colorControlActivated">#FFEAC45C</item>
+        <item name="android:textColorPrimary">#FFF4EBD0</item>
+        <item name="android:textColorSecondary">#FFC9D6C5</item>
+        <item name="android:textColorAlertDialogListItem">#FFF4EBD0</item>
+        <item name="buttonBarPositiveButtonStyle">@style/HeroDialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/HeroDialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/HeroDialogButton</item>
+    </style>
+    <style name="HeroDialogButton" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">#FFEAC45C</item>
+        <item name="android:fontFamily">@font/cinzel</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="GameTheme" parent="AppTheme">
+        <item name="android:windowBackground">#FF000000</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="28">shortEdges</item>
+    </style>
+</resources>

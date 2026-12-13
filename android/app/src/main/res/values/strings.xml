@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Four Swords Link</string>
+    <string name="home_subtitle" translatable="false">FOUR SWORDS · ONLINE</string>
+
+    <!-- Language selector (the language names are written in their own language) -->
+    <string name="language_label">Language</string>
+    <string name="language_system">System</string>
+    <string name="language_en" translatable="false">English</string>
+    <string name="language_es" translatable="false">Español</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="ok">OK</string>
+
+    <!-- Home screen -->
+    <string name="default_hero_name">Hero</string>
+    <string name="change_name">change name</string>
+    <string name="reading_game">Reading the game…</string>
+    <string name="rom_missing_title">No game loaded</string>
+    <string name="rom_missing_body">Pick your copy of “A Link to the Past &amp; Four Swords” (a .gba file). You only need to do this once.</string>
+    <string name="load_rom">Load my ROM</string>
+    <string name="rom_ready_fs">✦ Four Swords ready (%1$s)</string>
+    <string name="rom_loaded">✦ %1$s loaded</string>
+    <string name="rom_untitled">Untitled</string>
+    <string name="region_europe">Europe</string>
+    <string name="region_america">USA</string>
+    <string name="region_japan">Japan</string>
+    <string name="section_play">Play</string>
+    <string name="create_room">Create a room</string>
+    <string name="join_room">Join a room</string>
+    <string name="section_more">More</string>
+    <string name="play_local">On this phone</string>
+    <string name="controls">Controls</string>
+    <string name="change_game">Change game</string>
+    <string name="home_save_hint">Your game saves automatically under your name. Always use the same one and everyone gets their own save back.</string>
+    <string name="name_hint">Your name</string>
+    <string name="name_dialog_info">Always use the same name: that’s how everyone gets their saved game back.</string>
+    <string name="name_dialog_title_first">What’s your name, hero?</string>
+    <string name="done">Done</string>
+    <string name="need_rom_first">Load your ROM first</string>
+    <string name="room_code_title">Room code</string>
+    <string name="join">Join</string>
+    <string name="code_four_letters">The code is 4 letters long</string>
+    <string name="local_players_title">How many of you are playing on this phone?</string>
+    <plurals name="players_count">
+        <item quantity="one">%d player</item>
+        <item quantity="other">%d players</item>
+    </plurals>
+
+    <!-- Lobby -->
+    <string name="lobby_room_label">ROOM</string>
+    <string name="share">Share</string>
+    <string name="copy">Copy</string>
+    <string name="section_heroes">Heroes</string>
+    <string name="connecting">Connecting…</string>
+    <string name="start_game">Let’s play!</string>
+    <string name="advanced_settings">Advanced settings ▾</string>
+    <string name="input_delay_info">Button delay (raise it if the game keeps pausing to wait for someone):</string>
+    <string name="delay_auto">Automatic (recommended)</string>
+    <plurals name="delay_frames">
+        <item quantity="one">%1$d frame (%2$d ms)</item>
+        <item quantity="other">%1$d frames (%2$d ms)</item>
+    </plurals>
+    <string name="link_help_title">To link the consoles</string>
+    <string name="link_help_body">1. Everyone picks their save file and enters Four Swords.\n2. If it gets stuck on “Connecting the GBA consoles…”, player 1 presses B and then START.\n3. When 1P 2P 3P 4P appear, player 1 presses A.</string>
+    <string name="share_text">Join my Four Swords game! Room code: %1$s</string>
+    <string name="share_chooser">Share code</string>
+    <string name="clip_label">Room</string>
+    <string name="code_copied">Code copied</string>
+    <string name="the_host">the host</string>
+    <string name="lobby_host_waiting">Send the code to your friends. Waiting for heroes…</string>
+    <string name="lobby_host_ready">When everyone’s in, tap “Let’s play!” (2 to 4 players).</string>
+    <string name="lobby_guest_waiting">Waiting for %1$s to start the game…</string>
+    <string name="room_title">Room %1$s</string>
+    <string name="waiting_hero">Waiting for a hero…</string>
+    <string name="tag_host">Host</string>
+    <string name="tag_you">You</string>
+    <string name="saved_game">📜 Saved game · %1$s</string>
+    <string name="new_game">✨ New game</string>
+    <string name="need_two_heroes">You need at least 2 heroes.</string>
+    <string name="started_without_you">The game started without you.</string>
+
+    <!-- In game -->
+    <string name="tip_link">Tip: if it gets stuck on “Connecting the GBA consoles…”, player 1 presses B and then START.</string>
+    <string name="you_left">You left</string>
+    <string name="game_ended_title">Game over</string>
+    <string name="game_ended_message">%1$s.\n\nWhatever each of you saved in the game has been kept.</string>
+    <string name="menu_title">Menu</string>
+    <string name="menu_hide_touch">Hide touch controls</string>
+    <string name="menu_show_touch">Show touch controls</string>
+    <string name="menu_blend_on">Reduce flicker: on</string>
+    <string name="menu_blend_off">Reduce flicker: off</string>
+    <string name="menu_performance">Performance</string>
+    <string name="menu_exit">Leave the game</string>
+    <plurals name="perf_emulation">
+        <item quantity="one">Emulating %1$d GBA takes %2$.1f ms per frame (16.7 ms available).</item>
+        <item quantity="other">Emulating the %1$d GBAs takes %2$.1f ms per frame (16.7 ms available).</item>
+    </plurals>
+    <string name="perf_ok">Plenty of headroom.</string>
+    <string name="perf_tight">Cutting it close: close other apps or turn on your phone’s performance mode.</string>
+    <string name="exit_title">Leave?</string>
+    <string name="exit_online">The game will end for everyone. Anything saved in-game is kept.</string>
+    <string name="exit_local">Anything saved in-game is kept.</string>
+    <string name="exit">Leave</string>
+    <string name="keep_playing">Keep playing</string>
+
+    <!-- Game session -->
+    <string name="game_ended">Game ended</string>
+    <string name="player_left">%1$s disconnected</string>
+    <string name="player_left_unknown">A player disconnected</string>
+    <string name="desync">Out of sync with %1$s! Leave and start a new game.</string>
+    <plurals name="booting">
+        <item quantity="one">Starting %d GBA…</item>
+        <item quantity="other">Starting the %d GBAs…</item>
+    </plurals>
+    <string name="rom_load_failed">Couldn’t load the ROM</string>
+    <string name="waiting_ready">Waiting for everyone to be ready…</string>
+    <string name="ready_timeout">A player didn’t start up in time</string>
+    <string name="waiting_for">Waiting for %1$s…</string>
+    <string name="conn_lost_with">Lost connection with %1$s</string>
+    <string name="conn_lost_unknown">Lost connection with a player</string>
+    <string name="error_with">Error: %1$s</string>
+
+    <!-- Network / rooms server -->
+    <string name="server_error">Server error</string>
+    <string name="connection_closed">Connection closed</string>
+    <string name="no_server">Can’t reach the server (%1$s)</string>
+    <string name="err_version">Different app version. Everyone needs to update to the same one.</string>
+    <string name="err_code_in_use">That room code is already in use. Try again.</string>
+    <string name="err_no_room">That room doesn’t exist. Check the code.</string>
+    <string name="err_room_full">The room is full (4 players).</string>
+    <string name="err_started">The game has already started.</string>
+    <string name="err_rom_mismatch">Your ROM isn’t the same as the host’s.</string>
+    <string name="err_name_taken">There’s already someone called “%1$s” in the room. Change your name (each saved game goes with its name).</string>
+
+    <!-- ROM import -->
+    <string name="rom_read_failed">Couldn’t read the file.</string>
+    <string name="rom_not_gba">This doesn’t look like a GBA ROM.</string>
+    <string name="rom_bad_header">This doesn’t look like a GBA ROM (invalid header).</string>
+
+    <!-- Controls screen -->
+    <string name="controls_title">Controls &amp; gamepads</string>
+    <string name="touch_controls">On-screen controls</string>
+    <string name="touch_auto">Automatic (hidden when a gamepad is connected)</string>
+    <string name="touch_always">Always show</string>
+    <string name="touch_never">Always hide</string>
+    <string name="size">Size</string>
+    <string name="opacity">Opacity</string>
+    <string name="vibrate">Vibrate on press</string>
+    <string name="gamepad">Physical gamepad</string>
+    <string name="gamepad_help">Tap a GBA button, then press the gamepad button you want for it. The stick and D-pad always work as directions.</string>
+    <string name="reset_mapping">Reset to default mapping</string>
+    <string name="room_server">Room server</string>
+    <string name="save_server">Save server</string>
+    <string name="no_gamepad">No gamepad connected.</string>
+    <string name="gamepad_connected">Connected: %1$s</string>
+    <string name="unassigned">(unassigned)</string>
+    <string name="capture_title">Button %1$s</string>
+    <string name="capture_message">Press the gamepad button now…</string>
+    <string name="dir_up">Up</string>
+    <string name="dir_down">Down</string>
+    <string name="dir_left">Left</string>
+    <string name="dir_right">Right</string>
+</resources>

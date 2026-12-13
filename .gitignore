@@ -1,0 +1,26 @@
+# builds
+out/
+build-*/
+*.log
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.kotlin/
+*.apk
+*.aab
+# never commit games, BIOS or keys
+rom/
+testroms/
+*.gba
+*.gbc
+*.gb
+*.sav
+*.rvz
+*.iso
+*.zip
+*.keystore
+*.jks
+.wrangler/
+# prebuilt native libs: produced by android/native-build.sh
+android/app/src/main/jniLibs/

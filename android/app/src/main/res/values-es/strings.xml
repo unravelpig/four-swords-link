@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cuatro Espadas</string>
+
+    <string name="language_label">Idioma</string>
+    <string name="language_system">Sistema</string>
+
+    <string name="cancel">Cancelar</string>
+    <string name="back">Volver</string>
+    <string name="ok">Vale</string>
+
+    <string name="default_hero_name">Héroe</string>
+    <string name="change_name">cambiar nombre</string>
+    <string name="reading_game">Leyendo el juego…</string>
+    <string name="rom_missing_title">Falta el juego</string>
+    <string name="rom_missing_body">Elige tu copia de «A Link to the Past &amp; Four Swords» (archivo .gba). Solo hace falta una vez.</string>
+    <string name="load_rom">Cargar mi ROM</string>
+    <string name="rom_ready_fs">✦ Four Swords listo (%1$s)</string>
+    <string name="rom_loaded">✦ %1$s cargado</string>
+    <string name="rom_untitled">Sin título</string>
+    <string name="region_europe">Europa</string>
+    <string name="region_america">América</string>
+    <string name="region_japan">Japón</string>
+    <string name="section_play">Jugar</string>
+    <string name="create_room">Crear sala</string>
+    <string name="join_room">Unirme a una sala</string>
+    <string name="section_more">Más</string>
+    <string name="play_local">En este móvil</string>
+    <string name="controls">Controles</string>
+    <string name="change_game">Cambiar juego</string>
+    <string name="home_save_hint">Tu partida se guarda sola con tu nombre. Usad siempre el mismo y cada uno recupera la suya.</string>
+    <string name="name_hint">Tu nombre</string>
+    <string name="name_dialog_info">Usad siempre el mismo nombre: así cada uno recupera su partida guardada.</string>
+    <string name="name_dialog_title_first">¿Cómo te llamas, héroe?</string>
+    <string name="done">Listo</string>
+    <string name="need_rom_first">Primero carga tu ROM</string>
+    <string name="room_code_title">Código de la sala</string>
+    <string name="join">Entrar</string>
+    <string name="code_four_letters">El código tiene 4 letras</string>
+    <string name="local_players_title">¿Cuántos jugáis en este móvil?</string>
+    <plurals name="players_count">
+        <item quantity="one">%d jugador</item>
+        <item quantity="many">%d jugadores</item>
+        <item quantity="other">%d jugadores</item>
+    </plurals>
+
+    <string name="lobby_room_label">SALA</string>
+    <string name="share">Compartir</string>
+    <string name="copy">Copiar</string>
+    <string name="section_heroes">Héroes</string>
+    <string name="connecting">Conectando…</string>
+    <string name="start_game">¡A jugar!</string>
+    <string name="advanced_settings">Ajustes avanzados ▾</string>
+    <string name="input_delay_info">Retraso de botones (súbelo si el juego se para a menudo esperando a alguien):</string>
+    <string name="delay_auto">Automático (recomendado)</string>
+    <plurals name="delay_frames">
+        <item quantity="one">%1$d fotograma (%2$d ms)</item>
+        <item quantity="many">%1$d fotogramas (%2$d ms)</item>
+        <item quantity="other">%1$d fotogramas (%2$d ms)</item>
+    </plurals>
+    <string name="link_help_title">Para conectar las consolas</string>
+    <string name="link_help_body">1. Cada uno elige su archivo y entra en Four Swords.\n2. Si se queda en «Conectando las consolas GBA…», el jugador 1 pulsa B y después START.\n3. Cuando salgan 1P 2P 3P 4P, el jugador 1 pulsa A.</string>
+    <string name="share_text">¡Únete a mi partida de Cuatro Espadas! Código de sala: %1$s</string>
+    <string name="share_chooser">Compartir código</string>
+    <string name="clip_label">Sala</string>
+    <string name="code_copied">Código copiado</string>
+    <string name="the_host">el anfitrión</string>
+    <string name="lobby_host_waiting">Pasa el código a tus amigos. Esperando héroes…</string>
+    <string name="lobby_host_ready">Cuando estéis todos, pulsa «¡A jugar!» (de 2 a 4).</string>
+    <string name="lobby_guest_waiting">Esperando a que %1$s empiece la partida…</string>
+    <string name="room_title">Sala %1$s</string>
+    <string name="waiting_hero">Esperando héroe…</string>
+    <string name="tag_host">Anfitrión</string>
+    <string name="tag_you">Tú</string>
+    <string name="saved_game">📜 Partida guardada · %1$s</string>
+    <string name="new_game">✨ Partida nueva</string>
+    <string name="need_two_heroes">Hacen falta al menos 2 héroes.</string>
+    <string name="started_without_you">La partida empezó sin ti.</string>
+
+    <string name="tip_link">Consejo: si se queda en «Conectando las consolas GBA…», el jugador 1 pulsa B y luego START.</string>
+    <string name="you_left">Has salido</string>
+    <string name="game_ended_title">Fin de la partida</string>
+    <string name="game_ended_message">%1$s.\n\nLo que hayáis guardado dentro del juego se ha conservado para cada uno.</string>
+    <string name="menu_title">Menú</string>
+    <string name="menu_hide_touch">Ocultar controles táctiles</string>
+    <string name="menu_show_touch">Mostrar controles táctiles</string>
+    <string name="menu_blend_on">Suavizar parpadeo: sí</string>
+    <string name="menu_blend_off">Suavizar parpadeo: no</string>
+    <string name="menu_performance">Rendimiento</string>
+    <string name="menu_exit">Salir de la partida</string>
+    <plurals name="perf_emulation">
+        <item quantity="one">Emular %1$d GBA tarda %2$.1f ms por fotograma (hay 16,7 ms disponibles).</item>
+        <item quantity="many">Emular las %1$d GBA tarda %2$.1f ms por fotograma (hay 16,7 ms disponibles).</item>
+        <item quantity="other">Emular las %1$d GBA tarda %2$.1f ms por fotograma (hay 16,7 ms disponibles).</item>
+    </plurals>
+    <string name="perf_ok">Va sobrado.</string>
+    <string name="perf_tight">Va justo: cierra otras apps o activa el modo rendimiento del móvil.</string>
+    <string name="exit_title">¿Salir?</string>
+    <string name="exit_online">La partida terminará para todos. Lo guardado dentro del juego se conserva.</string>
+    <string name="exit_local">Lo guardado dentro del juego se conserva.</string>
+    <string name="exit">Salir</string>
+    <string name="keep_playing">Seguir jugando</string>
+
+    <string name="game_ended">Partida terminada</string>
+    <string name="player_left">%1$s se ha desconectado</string>
+    <string name="player_left_unknown">Un jugador se ha desconectado</string>
+    <string name="desync">¡Desincronizados con %1$s! Salid y empezad otra partida.</string>
+    <plurals name="booting">
+        <item quantity="one">Arrancando %d GBA…</item>
+        <item quantity="many">Arrancando las %d GBA…</item>
+        <item quantity="other">Arrancando las %d GBA…</item>
+    </plurals>
+    <string name="rom_load_failed">No se pudo cargar la ROM</string>
+    <string name="waiting_ready">Esperando a que todos estén listos…</string>
+    <string name="ready_timeout">Algún jugador no ha arrancado a tiempo</string>
+    <string name="waiting_for">Esperando a %1$s…</string>
+    <string name="conn_lost_with">Se ha perdido la conexión con %1$s</string>
+    <string name="conn_lost_unknown">Se ha perdido la conexión con un jugador</string>
+    <string name="error_with">Error: %1$s</string>
+
+    <string name="server_error">Error del servidor</string>
+    <string name="connection_closed">Conexión cerrada</string>
+    <string name="no_server">Sin conexión con el servidor (%1$s)</string>
+    <string name="err_version">Versión de la app distinta. Actualizad todos a la misma.</string>
+    <string name="err_code_in_use">Ese código de sala ya está en uso. Prueba otra vez.</string>
+    <string name="err_no_room">La sala no existe. Revisa el código.</string>
+    <string name="err_room_full">La sala está llena (4 jugadores).</string>
+    <string name="err_started">La partida ya ha empezado.</string>
+    <string name="err_rom_mismatch">Tu ROM no es la misma que la del anfitrión.</string>
+    <string name="err_name_taken">Ya hay alguien llamado «%1$s» en la sala. Cambia tu nombre (cada partida guardada va con el nombre).</string>
+
+    <string name="rom_read_failed">No se pudo leer el archivo.</string>
+    <string name="rom_not_gba">No parece una ROM de GBA.</string>
+    <string name="rom_bad_header">No parece una ROM de GBA (cabecera inválida).</string>
+
+    <string name="controls_title">Controles y mandos</string>
+    <string name="touch_controls">Controles en pantalla</string>
+    <string name="touch_auto">Automático (se ocultan al conectar un mando)</string>
+    <string name="touch_always">Mostrar siempre</string>
+    <string name="touch_never">Ocultar siempre</string>
+    <string name="size">Tamaño</string>
+    <string name="opacity">Opacidad</string>
+    <string name="vibrate">Vibrar al pulsar</string>
+    <string name="gamepad">Mando físico</string>
+    <string name="gamepad_help">Toca un botón de la GBA y pulsa el botón del mando que quieras usar. El joystick y la cruceta funcionan siempre como dirección.</string>
+    <string name="reset_mapping">Restablecer mapeo por defecto</string>
+    <string name="room_server">Servidor de salas</string>
+    <string name="save_server">Guardar servidor</string>
+    <string name="no_gamepad">Ningún mando conectado.</string>
+    <string name="gamepad_connected">Conectado: %1$s</string>
+    <string name="unassigned">(sin asignar)</string>
+    <string name="capture_title">Botón %1$s</string>
+    <string name="capture_message">Pulsa ahora el botón del mando…</string>
+    <string name="dir_up">Arriba</string>
+    <string name="dir_down">Abajo</string>
+    <string name="dir_left">Izquierda</string>
+    <string name="dir_right">Derecha</string>
+</resources>
